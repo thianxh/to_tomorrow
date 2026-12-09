@@ -1,0 +1,208 @@
+*{
+    padding: 0;
+    margin: 0 auto;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-bg: #0F1720 ;
+    --color-surface: #1A2535; 
+    --color-footer: #131D2A;
+    --color-accent: #FFB347 ;
+    --color-text: #FFFFFF ;
+    --color-muted: #94A3B8;
+    --color-on-accent: #0F1720 ;
+    --color-error: #FF6B6B ;
+
+    --tipografia-poppins: 'poppins';
+
+    --radio-pildora: 999px;
+    --radio-tarjeta:20px;
+}
+
+
+
+body{
+    font-family: var(--tipografia-poppins);
+    color: var(--color-text);
+    scroll-behavior: smooth;
+    background-color: var(--color-bg);
+}
+
+header{
+    width: 100vw;
+    background-color:var(--color-bg) ;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding:1rem 1rem;
+    position: relative;
+    z-index: 3;
+    > a{
+        width: 20%;
+        color: var(--color-text);
+        font-size: 1.5rem;
+        font-weight: 700;
+        > span{
+            color: var(--color-accent);
+            font-weight: 300;
+        }
+    }
+    > nav > ul {
+        display: flex;
+        gap: 1rem;
+        > li > a{
+            color: var(--color-muted);
+        }
+    }
+}
+
+main{
+    background-color: var(--color-bg);
+    display: flex;
+    flex-direction: column;
+    gap: 10rem;
+}
+
+.hero-section{
+    background-color: var(--color-bg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    height: 60vh;
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    > h1{
+        text-align: center;
+        color: var(--color-accent);
+        font-size: clamp(2rem, 1.5rem + 2vw, 3rem);
+        > span{
+            color: var(--color-text);
+            display: block;
+        }
+    }
+    > p{
+        text-align: center;
+        width: 50%;
+        color: var(--color-muted);
+        font-weight: 500;
+    }
+    form{
+        display: flex;
+        gap: 1rem;
+        margin-top: 1rem;
+        > label{
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+        > p{
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0; 
+        }
+        > input {
+            border-radius: var(--radio-pildora);
+            padding: 0.5rem;
+            background-color: var(--color-bg);
+            border: none;
+            border : 0.8px solid var(--color-text);
+            color: var(--color-text);
+        }
+        > button {
+            padding: 0.5rem 1rem;
+            font-weight: 700;
+            background-color: var(--color-accent);
+            border: none;
+            border-radius: var(--radio-pildora);
+        }
+    }
+}
+
+.hero-ligth{
+    inset: 0;
+    position: absolute;
+    z-index: 1;
+        background: radial-gradient(
+        ellipse 60% 50% at 50% 10%,
+        rgba(255, 179, 71, 0.28) 0%,
+        rgba(255, 179, 71, 0.12) 40%,
+        transparent 100%
+    );
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2;
+    background: repeating-linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.03) 0 1px,
+        transparent 1px 60px
+    );
+}
+
+.nosotros-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    > article{
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+    h2{
+        font-size: clamp(1.8rem, 1.4rem + 2vw, 2.7rem);
+        margin-left: 0;
+    }
+    p{
+        color: var(--color-muted);
+    }
+    a{
+        display: block;
+        width: max-content;
+        background-color: var(--color-accent);
+        padding: 0.5rem 1rem;
+        border-radius: var(--radio-pildora);
+        margin-left: 0;
+        color: var(--color-on-accent);
+        font-weight: 700;
+        font-size: 0.7rem;
+    }
+    figure{
+        width: 80%;
+    }
+    img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 1rem;
+    }
+}
+
+.espacios-section{
+    display: flex;
+    h2{
+        font-size: clamp(1.8rem, 1.4rem + 2vw, 2.7rem);
+        margin-left: 0;
+    }
+}

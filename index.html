@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba Tecnica Riwi</title>
+    <meta name="description" content="Altura Cowork: escritorios, oficinas privadas y salas de reunión en El Poblado, Laureles y Envigado">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- <a href="#contenido" class="skip-link">Saltar al contenido</a> -->
+    <header class="header">
+        <a href="#inicio">Altura <span>Cowork</span></a>
+        <nav aria-label="Principal">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#espacios">Espacios</a></li>
+                <li><a href="#faq">Preguntas</a></li>
+                <li><a href="#opiniones">Opiniones</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="contenido">
+        <section class="hero-section" id="inicio" aria-labelledby="titulo-hero">
+            <h1 id="titulo-hero">Espacios que impulsan <span>tu forma de trabajar</span></h1>
+            <p>Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca
+                sin preocuparse por nada más.
+            </p>
+            <form action="#inicio">
+                <label for="correo">Correo Electrónico</label>
+                <input type="email" name="correo" id="correo" placeholder="tucorreo@ejemplo.com" required>
+                <p id="ayuda-visita">Te enviaremos una invitación con los detalles de tu visita.</p>
+                <button type="submit" aria-describedby="ayuda-visita">Reservar visita</button>
+            </form>
+            <div class="hero-ligth"></div>
+        </section>
+        <section class="nosotros-section" id="nosotros" aria-labelledby="titulo-nosotros">
+            <article>
+                <h2 id="titulo-nosotros">Un lugar pensao para concentrarte y contectar</h2>
+                <p>Tenemos tres sedes en El Poblado, Laureles y Envigado con internet de fibra, café de
+                    origen y comunidad. Llegas con tu portátil y nosotros nos encargamos del resto.
+                </p>
+                <a href="">Ver espacios</a>
+            </article>
+            <figure>
+                <img src="./assets/img/annie-spratt-QckxruozjRg-unsplash.jpg" alt="Personas trabajando en un coworking">
+            </figure>
+        </section>
+        <section class="espacios-section" id="espacios" aria-labelledby="titulo-espacios">
+            <div>
+                <h2 id="titulo-espacios">Planes para cada etapa de tu equipo</h2>
+                <p>
+                    Freelancers, startups y equipos remotos ya trabajan con nosotros todos los días.
+                </p>
+            </div>
+            <div>
+                <article>
+                    <h3>Escritorio Flexible</h3>
+                    <p>Elige cualquier puesto libre y trabaja el día que quieras.</p>
+                </article>
+                <article>
+                    <h3>Oficina privada</h3>
+                    <p>Un espacio cerrado para tu equipo, con llave y mobiliario incluido.</p>
+                </article>
+                <article>
+                    <h3>Salas de reunión</h3>
+                    <p>Resérvalas por horas, con pantalla y videollamada listas.</p>
+                </article>
+            </div>
+        </section>
+        <section class="faq-section" id="faq" aria-labelledby="titulo-faq">
+            <div>
+                <h2 id="titulo-faq">Preguntas frecuentes</h2>
+                <details>
+                    <summary>¿Puedo visitar antes de pagar?</summary>
+                    <p>
+                        Sí. Reserva una visita gratis y trabaja un día completo
+                        con nosotros.
+                    </p>
+                </details>
+                <details>
+                    <summary>¿Qué incluye la membresía?</summary>
+                    <p>
+                        Internet, café, impresión básica, lockers y acceso a
+                        eventos de la comunidad.
+                    </p>
+                </details>
+                <details>
+                    <summary>¿Puedo cambiar de plan?</summary>
+                    <p>
+                        Claro. Puedes subir o bajar de plan cada mes sin penalidad.
+                    </p>
+                </details>
+            </div>
+            <aside>
+                <h3>¿Quieres conocer Altura?</h3>
+                <p>Suscríbete a nuestro boletín y recibe eventos,
+                promociones y novedades de la comunidad.</p>
+                <form action="#faq" method="post">
+                    <label for="correo-boletin">Correo Electrónico para el boletín</label>
+                    <input type="email" name="correo-boletin" id="correo-boletin" autocomplete="email" required>
+                    <button type="submit">Suscribirme</button>
+                </form>
+            </aside>
+        </section>
+        <section id="opiniones" aria-labelledby="titulo-opiniones">
+            <h2 id="titulo-opiniones">
+                Lo que dice nuestra comunidad
+            </h2>
+            <article>
+                <p><strong>Laura Mejia</strong>, Diseñadora freelance </p>
+                <blockquote>
+                <p>Desde que trabajo en Altura soy el doble de
+                productiva. Y el café es buenísimo.</p>
+                </blockquote>
+            </article>
+            <article>
+                <p><strong>Andrés Cardona</strong>, CEO de una startup</p>
+                <blockquote>
+                <p>Pasamos de tres a doce personas sin cambiar de
+                oficina. Crecieron con nosotros</p> 
+                </blockquote>
+            </article>
+            <article>
+                <p><strong>Sofía Rendón</strong>, Desarrolladora remota</p>
+                <blockquote>
+                <p>Encontré una comunidad increíble. Ya no
+                trabajo sola desde la casa.</p>  
+                </blockquote>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Altura Cowork. Todos los derechos reservados.</p>
+        <nav aria-label="Pie de pagina">
+            <a href="">Nosotros</a>
+            <a href="">Espacios</a>
+            <a href="">Opiniones</a>
+            <a href="#inicio">Volver arriba</a>
+        </nav>
+    </footer>
+</body>
+</html>
